@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/vanducng/structured/compare/v0.4.0...v0.5.0) (2026-12-22)
+
+
+### Features
+
+* added in-place editing of the title, subtasks, and note ([#10](https://github.com/vanducng/structured/issues/10)) ([e5cead5](https://github.com/vanducng/structured/commit/e5cead5f99ccaf4654d972ea81af0ab14d92cba8))
+
 ## [0.4.0](https://github.com/vanducng/structured/compare/v0.3.0...v0.4.0) (2026-10-23)
 
 
